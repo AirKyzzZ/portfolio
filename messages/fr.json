@@ -32,8 +32,8 @@
     "about": "À propos",
     "bio1": "Je suis Maxime, 20 ans, ingénieur logiciel à Bordeaux et étudiant en troisième année à l'EPSI. J'ai commencé à bidouiller des ordinateurs enfant, surtout parce que j'aimais comprendre comment les choses marchent. Ça s'est transformé en sites web pour les gens autour de moi, et je ne me suis jamais vraiment arrêté. J'apprends encore surtout en construisant quelque chose et en regardant où ça casse.",
     "bio2": "Une bonne partie de ce que je fais revient à la confiance : savoir à qui on a affaire, humain ou IA, et pouvoir le vérifier soi-même. Je ne pense pas que ça doive dépendre d'une seule entreprise ou d'une seule autorité qui tient la liste. Les agents IA vont bientôt agir pour nous un peu partout, et aujourd'hui personne ne peut vraiment dire qui est un agent ni qui l'envoie. Je tiens à l'identité auto-souveraine, à la vie privée et au web ouvert, et oui, j'aime le web3. Je mise le début de ma carrière sur l'idée que c'est un des grands problèmes de la décennie qui vient.",
-    "bio3": "Au quotidien, ça veut dire Verana chez 2060.io, une couche de confiance ouverte pour l'identité numérique : un registre public de qui a le droit d'émettre ou de vérifier quels credentials. Je construis le dashboard Verana, l'émetteur et le vérifieur OpenID4VC de VS Agent, et l'outillage qui vérifie si les portefeuilles d'identité arrivent vraiment à se parler (souvent, non). J'ai co-écrit une partie des specs, et quelques-uns de mes correctifs sont remontés dans credo-ts, à l'OpenWallet Foundation. Je suis aussi membre du W3C Credentials Community Group et de Trust over IP, ce qui veut surtout dire beaucoup de lecture de specs.",
-    "bio4": "Le reste de la semaine se partage entre quelques autres choses. J'ai cofondé CiteMe, où je suis CIO, qui mesure ce que ChatGPT, Perplexity et les autres disent d'une entreprise. Je suis en alternance chez Hop Hop Immo, sur leur plateforme immobilière dédiée au neuf. Je dirige Klyx, un petit studio web et IA pour les startups. Et j'ai lancé Euthyne, qui enregistre ce que les agents IA ont fait et ce qu'ils avaient le droit de faire, pour que n'importe qui puisse le vérifier. Le sommeil est négociable. Quand je peux, je passe aux meetups du GDG Bordeaux.",
+    "bio3": "Au quotidien, ça veut dire Verana chez 2060.io, une couche de confiance ouverte pour l'identité numérique : un registre public de qui a le droit d'émettre ou de vérifier quels credentials. Je pilote le frontend du dashboard Verana, j'ai construit le Verana Playground qui branche la couche de confiance sur plus de 10 portefeuilles d'identité, j'ai écrit l'émetteur et le vérifieur OpenID4VC de VS Agent, et je continue de vérifier si ces portefeuilles arrivent vraiment à se parler (souvent, non). J'ai co-écrit une partie des specs, et quelques-uns de mes correctifs sont remontés dans credo-ts, à l'OpenWallet Foundation. Je suis core member de la Verana Foundation, et depuis novembre je fais partie du FG-TIDA, le groupe spécialisé de l'UIT-T sur la confiance et l'identité pour les humains et l'IA agentique, via 2060.io. Je suis aussi membre du W3C Credentials Community Group et de Trust over IP, ce qui veut surtout dire beaucoup de lecture de specs.",
+    "bio4": "Le reste de la semaine se partage entre quelques autres choses. J'ai cofondé CiteMe, où je suis CIO, qui mesure ce que ChatGPT, Perplexity et les autres disent d'une entreprise. Je suis en alternance chez Hop Hop Immo, sur leur plateforme immobilière dédiée au neuf. Je dirige Klyx, une petite agence de conseil web et IA. Et j'ai lancé Euthyne, qui enregistre ce que les agents IA ont fait et ce qu'ils avaient le droit de faire, pour que n'importe qui puisse le vérifier. Le sommeil est négociable. Quand je peux, je passe aux meetups du GDG Bordeaux.",
     "researchInterests": "Ce qui m'intéresse",
     "interests": [
       "La traçabilité vérifiable des agents IA",
@@ -43,6 +43,18 @@
     ],
     "news": "Actualités",
     "newsItems": [
+      {
+        "date": "2026.11",
+        "text": "Membre du groupe spécialisé de l'UIT-T sur la confiance et l'identité pour les humains et l'IA agentique (FG-TIDA), avec 2060.io"
+      },
+      {
+        "date": "2026.11",
+        "text": "hermes-superagent référencé dans le catalogue officiel de plugins de Hermes Agent"
+      },
+      {
+        "date": "2026.11",
+        "text": "Core member de la Verana Foundation"
+      },
       {
         "date": "2026.10",
         "text": "Lancement d'Euthyne, première version de la CLI pour Claude Code"
@@ -86,6 +98,10 @@
       {
         "date": "2026.08",
         "text": "Membre du W3C Credentials Community Group, de Trust over IP, de l'Agentic AI Foundation et de la Linux Foundation"
+      },
+      {
+        "date": "2026.07",
+        "text": "Lead frontend sur Verana chez 2060.io"
       },
       {
         "date": "2026.06",
@@ -158,28 +174,28 @@
         "desc": "Traçabilité vérifiable des agents IA, en commençant par les agents de code. Construit seul : une CLI en Go qui capture les sessions Claude Code via des hooks et signe un reçu par appel d'outil sur la machine du développeur, les réglages de permissions de l'agent capturés comme mandat signé, un journal public en ajout seul ancré avec OpenTimestamps, un vérificateur sans compte, et le dashboard."
       },
       {
-        "title": "Ingénieur logiciel",
+        "title": "Ingénieur logiciel lead & chercheur",
         "company": "2060.io / Verana",
         "period": "Sep 2025 – Aujourd'hui",
-        "desc": "Ingénieur full-stack sur Verana, une couche de confiance ouverte pour l'identité numérique. Une grande partie du dashboard Verana (Next.js), dont la refonte v4 et la fonctionnalité Corporation avec gouvernance, délégations d'opérateur et fee grants. Plugin émetteur et vérifieur OpenID4VC pour VS Agent, avec émission de SD-JWT VC et vérifications de confiance fermées par défaut. Coauteur des spécifications Verana et de la section SD-JWT VC de la spec Verifiable Trust. Intégration de la résolution de confiance dans des portefeuilles d'identité existants et outillage de conformité qui les teste sur de vrais appareils. Correctifs fusionnés dans credo-ts."
+        "desc": "Ingénieur full-stack sur Verana, une couche de confiance ouverte pour l'identité numérique. Arrivé en stage en septembre 2025, ingénieur logiciel et chercheur à partir d'octobre 2025, lead depuis juillet 2026. Je pilote le frontend du dashboard Verana (Next.js, shadcn/ui) : la refonte v0.23, la gouvernance Corporation avec délégations d'opérateur et fee grants, et la relecture du travail frontend de l'équipe. Construction du Verana Playground, en ligne sur le testnet, qui intègre la couche de confiance dans plus de 10 portefeuilles d'identité : le portefeuille de référence EUDI, Paradym, Sphereon, Procivis, AltMe et Inji de MOSIP. Plugin émetteur et vérifieur OpenID4VC pour VS Agent (OID4VCI, OID4VP, SD-JWT VC, vérifications de confiance fermées par défaut). Contributeur à la Verifiable Trust Spec v4 et v5, dont la section SD-JWT VC. Refonte du Verana Visualizer et rédaction de sa spec v4. Recherche sur l'interopérabilité des portefeuilles, plus de 370 PR fusionnées sur verana-labs, et des correctifs fusionnés dans credo-ts à l'OpenWallet Foundation (10 PR fusionnées)."
       },
       {
         "title": "Cofondateur & CIO",
         "company": "CiteMe",
         "period": "Juin 2026 – Aujourd'hui",
-        "desc": "Plateforme de generative engine optimization qui mesure et améliore la visibilité des marques dans les moteurs de recherche IA. Je porte les données, la direction backend et l'infrastructure : Supabase avec Postgres et pgvector pour la recherche, une file de jobs maison, la couche LLM multi-fournisseurs, ainsi que l'observabilité et la facturation derrière un produit avec des clients payants."
+        "desc": "Plateforme de generative engine optimization qui mesure et améliore la visibilité des marques dans les moteurs de recherche IA. Je porte les données, la direction backend et l'infrastructure : Supabase avec Postgres et pgvector pour la recherche, une file de jobs maison, la couche LLM multi-fournisseurs, ainsi que l'observabilité et la facturation derrière un produit avec des clients payants. Je porte aussi la surface développeur : la CLI npm et le serveur MCP (plus de 1 500 téléchargements), et le MCP hébergé."
       },
       {
-        "title": "Ingénieur logiciel (alternance)",
+        "title": "Ingénieur fullstack & IA (alternance)",
         "company": "Hop Hop Immo",
         "period": "Jan 2026 – Aujourd'hui",
-        "desc": "Construction de Hoppy, l'assistant IA conversationnel qui aide les acheteurs à chercher dans un catalogue de plus de 28 000 logements neufs. Travail sur le site Next.js et son API Java : pages annonces et programmes, pages villes, recherche géographique, simulateurs de financement, comptes utilisateurs, bandeau de consentement maison, et le pipeline d'agents Python qui rédige le contenu. Stage début 2026, freelance à partir de mars, alternance depuis septembre 2026."
+        "desc": "Plateforme française d'achat de logements neufs : plus de 28 000 annonces, pages programmes et villes, recherche géographique, simulateurs de financement et de défiscalisation, comptes acheteurs, et Hoppy, un assistant vocal IA disponible 24h/24. Premier recruté : stage à partir de janvier 2026, freelance dès février, alternance depuis septembre 2026. J'ai construit Hoppy, le simulateur Jeanbrun et ses pages SEO, l'admin AI Writer et le pipeline de contenu Python qui l'alimente, un journal de preuves de consentement RGPD et une file d'effacement des leads, et j'ai réparé la CI pour que la suite de 1 161 tests tourne vraiment."
       },
       {
         "title": "Fondateur",
         "company": "Klyx",
         "period": "Avr 2025 – Aujourd'hui",
-        "desc": "Studio web et IA pour les startups et les équipes tech, mené de bout en bout : audits IA, sites pensés pour être lus par Google et les moteurs IA, et assistants ou agents livrés en sprints de deux semaines. Clients : PKBA, Kenzi, Reciproq."
+        "desc": "Agence de conseil web et IA à Bordeaux. Du conseil : audits techniques et IA, choix d'architecture et de stack, stratégie GEO et SEO, cadrage. De l'ingénierie embarquée (forward-deployed), avec un ingénieur intégré à l'équipe du client : mon travail chez Verana et 2060.io passe par Klyx. Et des offres au périmètre fixe : audit IA, sprint IA, automatisation IA, sites. Plus de 6 sites clients livrés. Clients : PKBA, Kenzi, Reciproq."
       },
       {
         "title": "Développeur web",
@@ -189,6 +205,12 @@
       }
     ],
     "education": [
+      {
+        "title": "Visiting Student en informatique",
+        "school": "Université Tsinghua",
+        "period": "Sep 2027",
+        "desc": "Visiting Student en informatique, entrée prévue en septembre 2027."
+      },
       {
         "title": "Cursus d'ingénierie informatique",
         "school": "EPSI Bordeaux",
@@ -223,7 +245,7 @@
     "engagement": [
       {
         "title": "Organismes de normalisation",
-        "desc": "Membre du W3C Credentials Community Group, de la Trust over IP Foundation, de l'Agentic AI Foundation et de la Linux Foundation. Co-auteur des spécifications de confiance Verana."
+        "desc": "Core member de la Verana Foundation. Membre du groupe spécialisé de l'UIT-T sur la confiance et l'identité pour les humains et l'IA agentique (FG-TIDA) depuis novembre 2026, via 2060.io. Membre du W3C Credentials Community Group, de la Trust over IP Foundation, de l'Agentic AI Foundation et de la Linux Foundation. Co-auteur des spécifications de confiance Verana."
       },
       {
         "title": "Open Source",
@@ -242,7 +264,7 @@
         "desc": "Membre actif du Google Developer Group depuis 2024, participation aux meetups et codelabs web, cloud et IA de l'écosystème tech bordelais."
       }
     ],
-    "metaDescription": "Ingénieur logiciel chez 2060.io, sur Verana. Expérience, formation, compétences techniques et engagement communautaire."
+    "metaDescription": "Lead software engineer chez 2060.io, sur Verana. Expérience, formation, compétences techniques et engagement communautaire."
   },
   "talks": {
     "title": "Talks & Présentations",
