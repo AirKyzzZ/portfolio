@@ -10,7 +10,7 @@ export function PersonSchema({ locale }: PersonSchemaProps) {
     '@type': 'Person',
     name: 'Maxime Mansiet',
     url: `${SITE_URL}/${locale}/`,
-    jobTitle: 'Software Engineer',
+    jobTitle: 'Lead Software Engineer & Researcher',
     email: SOCIAL_LINKS.email.replace('mailto:', ''),
     worksFor: [
       { '@type': 'Organization', name: '2060.io', url: 'https://2060.io' },
@@ -34,6 +34,8 @@ export function PersonSchema({ locale }: PersonSchemaProps) {
       'AI Agent Accountability',
     ],
     memberOf: [
+      { '@type': 'Organization', name: 'Verana Foundation', url: 'https://verana.io' },
+      { '@type': 'Organization', name: 'ITU-T Focus Group on Trust and Identity for Humans and Agentic AI (FG-TIDA)', url: 'https://www.itu.int' },
       { '@type': 'Organization', name: 'W3C Credentials Community Group', url: 'https://www.w3.org/community/credentials/' },
       { '@type': 'Organization', name: 'Trust over IP Foundation', url: 'https://trustoverip.org' },
       { '@type': 'Organization', name: 'Agentic AI Foundation', url: 'https://agentic-ai.foundation' },
