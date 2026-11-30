@@ -1,5 +1,42 @@
 [
   {
+    "slug": "leonida-victory",
+    "title": "Leonida & VIctory",
+    "description": "Projets open source qui portent nativement la version Xbox de GTA VI sur PC. J'ai travaillé sur le runtime C++ / Vulkan.",
+    "longDescription": "Contributeur à Leonida et VIctory, des projets open source qui portent nativement la version Xbox de GTA VI sur PC. Sur Leonida, j'ai travaillé sur le runtime C++ / Vulkan : chargeur PE, système de fichiers, couches GameInput et XGameRuntime, décodeur audio et visionneuse de modèles, plus de la doc et des tests (21 commits sur main). Contributeur à VIctory.",
+    "technologies": [
+      "C++",
+      "Vulkan"
+    ],
+    "featured": true,
+    "year": 2026
+  },
+  {
+    "slug": "hermes-superagent",
+    "title": "hermes-superagent",
+    "description": "Plugin pour Hermes Agent de Nous Research, référencé dans son catalogue officiel de plugins : un routeur devant un worker par tâche, un watchdog qui relance les workers bloqués, et un registre qui ne perd jamais une issue, une tâche ou une session Claude Code.",
+    "technologies": [
+      "Python",
+      "Hermes Agent",
+      "Claude Code"
+    ],
+    "sourceUrl": "https://github.com/AirKyzzZ/hermes-superagent",
+    "featured": true,
+    "year": 2026
+  },
+  {
+    "slug": "math-harness",
+    "title": "math-harness",
+    "description": "Lancez votre propre Claude ou Codex sur des problèmes de maths ouverts. Une preuve ne compte qu'une fois vérifiée par Lean, via lake comparator.",
+    "technologies": [
+      "Python",
+      "Lean 4"
+    ],
+    "sourceUrl": "https://github.com/AirKyzzZ/math-harness",
+    "featured": false,
+    "year": 2026
+  },
+  {
     "slug": "euthyne",
     "title": "Euthyne",
     "description": "Traçabilité vérifiable des agents IA : ce que chaque agent avait le droit de faire à côté de ce qu'il a fait, signé et vérifiable par tous. En commençant par les agents de code.",
@@ -56,7 +93,7 @@
     "slug": "citeme",
     "title": "CiteMe",
     "description": "Plateforme de generative engine optimization qui mesure la fréquence à laquelle les moteurs de recherche IA citent une marque.",
-    "longDescription": "La recherche migre de Google vers les moteurs de réponse IA. CiteMe crawle un site, lance des audits multi-fournisseurs sur les principaux moteurs IA, et renvoie un score de 0 à 100 assorti de correctifs priorisés et actionnables. Un traqueur révèle les visites réelles des bots IA, pour que les clients voient quels moteurs lisent leur contenu. Je l'ai cofondée et j'en suis le CIO, en charge des données, de la direction backend et de l'infrastructure. Tourne sur Next.js 16, React 19, Supabase avec pgvector pour la recherche, une file de jobs maison, une couche LLM multi-fournisseurs et la facturation Stripe.",
+    "longDescription": "La recherche migre de Google vers les moteurs de réponse IA. CiteMe crawle un site, lance des audits multi-fournisseurs sur les principaux moteurs IA, et renvoie un score de 0 à 100 assorti de correctifs priorisés et actionnables. Un traqueur révèle les visites réelles des bots IA, pour que les clients voient quels moteurs lisent leur contenu. Je l'ai cofondée et j'en suis le CIO, en charge des données, de la direction backend et de l'infrastructure. Tourne sur Next.js 16, React 19, Supabase avec pgvector pour la recherche, une file de jobs maison, une couche LLM multi-fournisseurs et la facturation Stripe. Je porte aussi la surface développeur : la CLI npm et le serveur MCP, plus de 1 500 téléchargements, et le MCP hébergé.",
     "technologies": [
       "Next.js",
       "React",
@@ -72,8 +109,8 @@
   {
     "slug": "klyx",
     "title": "Klyx",
-    "description": "Studio web et IA pour les startups et les équipes tech : sites, audits IA, assistants et agents.",
-    "longDescription": "Klyx est le studio que j'ai fondé à Bordeaux. Parti d'un studio web, il fait aujourd'hui du web et de l'IA pour les startups et les équipes tech : un audit IA pour trouver où elle rapporte vraiment, des sites pensés pour être lus par Google comme par les moteurs IA, et des assistants, agents et serveurs MCP livrés en sprints de deux semaines sur les données du client. Les clients parlent directement à la personne qui écrit le code.",
+    "description": "Agence de conseil web et IA à Bordeaux : conseil, ingénierie embarquée et offres IA et web au périmètre fixe.",
+    "longDescription": "Klyx est l'agence de conseil web et IA que j'ai fondée à Bordeaux. D'abord du conseil : audits techniques et IA, choix d'architecture et de stack, stratégie GEO et SEO, cadrage. Ensuite de l'ingénierie embarquée (forward-deployed), avec un ingénieur intégré à l'équipe du client ; mon travail chez Verana et 2060.io passe par Klyx. Et des offres au périmètre fixe : audit IA, sprint IA, automatisation IA, sites. Plus de 6 sites clients livrés à ce jour. Les clients parlent directement à la personne qui écrit le code.",
     "technologies": [
       "Next.js",
       "TypeScript",
@@ -88,12 +125,13 @@
   {
     "slug": "hophopimmo",
     "title": "Hop Hop Immo",
-    "description": "Plateforme immobilière du neuf avec Hoppy, un assistant IA conversationnel sur plus de 28 000 logements.",
-    "longDescription": "Hop Hop Immo est une plateforme bordelaise dédiée au logement neuf, avec un catalogue de plus de 28 000 biens. J'ai construit Hoppy, l'assistant IA conversationnel en ligne sur le site, qui qualifie les acheteurs et les oriente vers les logements qui leur correspondent. Au-delà de Hoppy, je travaille sur le site Next.js et son API Java : pages annonces et programmes, pages villes, recherche géographique, simulateurs de financement, comptes utilisateurs et bandeau de consentement maison, ainsi que le pipeline d'agents Python qui rédige le contenu. J'y suis entré en stage en janvier 2026 et j'y suis en alternance depuis septembre.",
+    "description": "Plateforme française du logement neuf avec plus de 28 000 annonces et Hoppy, un assistant vocal IA disponible 24h/24.",
+    "longDescription": "Hop Hop Immo est une plateforme française d'achat de logements neufs : plus de 28 000 annonces, pages programmes et villes, recherche géographique, simulateurs de financement et de défiscalisation, comptes acheteurs, et Hoppy, un assistant vocal IA disponible 24h/24. Je suis le premier recruté : stagiaire à partir de janvier 2026, freelance dès février, alternant depuis septembre. J'ai construit Hoppy, le simulateur Jeanbrun et ses pages SEO, l'admin AI Writer et le pipeline de contenu Python qui l'alimente, un journal de preuves de consentement RGPD et une file d'effacement des leads, et j'ai réparé la CI pour que la suite de 1 161 tests tourne vraiment.",
     "technologies": [
       "Next.js",
       "TypeScript",
       "Node.js",
+      "Python",
       "ElevenLabs",
       "Intégrations CRM"
     ],
