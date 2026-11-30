@@ -32,8 +32,8 @@
     "about": "About",
     "bio1": "I'm Maxime, 20, a software engineer in Bordeaux and a third-year student at EPSI. I started playing around with computers as a kid, mostly because I liked figuring out how things work. That turned into building websites for people around me, and I never really stopped. I still learn mostly by building something and seeing where it breaks.",
     "bio2": "A lot of what I work on comes down to trust: knowing who you're dealing with, human or AI, and being able to check it yourself. I don't think that should depend on one company or one authority holding the list. AI agents are about to act for us all over the place, and right now nobody can really tell who an agent is or who sent it. I care about self-sovereign identity, privacy and the open web, and yes, I like web3. I'm betting my early career on this being one of the big problems of the next decade.",
-    "bio3": "Day to day, that means Verana at 2060.io, an open trust layer for digital identity: a public registry of who is allowed to issue or verify which credentials. I build the Verana dashboard, the OpenID4VC issuer and verifier in VS Agent, and the tooling that checks whether identity wallets can actually talk to each other (often they can't). I co-wrote parts of the specs, and a few of my fixes went upstream into credo-ts at the OpenWallet Foundation. I'm also in the W3C Credentials Community Group and Trust over IP, which mostly means a lot of spec reading.",
-    "bio4": "The rest of the week is split between a few other things. I co-founded CiteMe, where I'm CIO, which measures what ChatGPT, Perplexity and the others say about a company. I'm an apprentice at Hop Hop Immo, working on their new-build real estate platform. I run Klyx, a small web and AI studio for startups. And I've started Euthyne, which records what AI agents did and what they were allowed to do, so anyone can check. Sleep is negotiable. When I can, I'm at GDG Bordeaux meetups.",
+    "bio3": "Day to day, that means Verana at 2060.io, an open trust layer for digital identity: a public registry of who is allowed to issue or verify which credentials. I lead the frontend of the Verana dashboard, built the Verana Playground that plugs the trust layer into 10+ identity wallets, wrote the OpenID4VC issuer and verifier in VS Agent, and keep checking whether those wallets can actually talk to each other (often they can't). I co-wrote parts of the specs, and a few of my fixes went upstream into credo-ts at the OpenWallet Foundation. I'm a core member of the Verana Foundation, and since November I'm in FG-TIDA, the ITU-T focus group on trust and identity for humans and agentic AI, through 2060.io. I'm also in the W3C Credentials Community Group and Trust over IP, which mostly means a lot of spec reading.",
+    "bio4": "The rest of the week is split between a few other things. I co-founded CiteMe, where I'm CIO, which measures what ChatGPT, Perplexity and the others say about a company. I'm an apprentice at Hop Hop Immo, working on their new-build real estate platform. I run Klyx, a small web consulting and AI agency. And I've started Euthyne, which records what AI agents did and what they were allowed to do, so anyone can check. Sleep is negotiable. When I can, I'm at GDG Bordeaux meetups.",
     "researchInterests": "What I'm into",
     "interests": [
       "Accountability for AI agents",
@@ -43,6 +43,18 @@
     ],
     "news": "News",
     "newsItems": [
+      {
+        "date": "2026.11",
+        "text": "Joined the ITU-T Focus Group on Trust and Identity for Humans and Agentic AI (FG-TIDA) with 2060.io"
+      },
+      {
+        "date": "2026.11",
+        "text": "hermes-superagent is in the official Hermes Agent plugin catalog"
+      },
+      {
+        "date": "2026.11",
+        "text": "Core member of the Verana Foundation"
+      },
       {
         "date": "2026.10",
         "text": "Started Euthyne, first CLI release for Claude Code"
@@ -86,6 +98,10 @@
       {
         "date": "2026.08",
         "text": "Joined the W3C Credentials Community Group, Trust over IP, the Agentic AI Foundation and the Linux Foundation"
+      },
+      {
+        "date": "2026.07",
+        "text": "Became frontend lead on Verana at 2060.io"
       },
       {
         "date": "2026.06",
@@ -158,28 +174,28 @@
         "desc": "Accountability for AI agents, starting with coding agents. Building it solo: a Go CLI that captures Claude Code sessions through hooks and signs a receipt per tool call on the developer's machine, the agent's permission settings captured as a signed mandate, a public append-only log anchored with OpenTimestamps, a verifier that needs no account, and the dashboard."
       },
       {
-        "title": "Software Engineer",
+        "title": "Lead Software Engineer & Researcher",
         "company": "2060.io / Verana",
         "period": "Sep 2025 – Present",
-        "desc": "Full-stack engineer on Verana, an open trust layer for digital identity. Built large parts of the Verana dashboard (Next.js), including the v4 redesign and the Corporation feature with governance, operator grants and fee grants. Wrote the OpenID4VC issuer and verifier plugin for VS Agent, with SD-JWT VC issuance and fail-closed trust checks. Co-authored the Verana specifications and the SD-JWT VC section of the Verifiable Trust spec. Patched trust resolution into existing identity wallets and built the conformance tooling that tests them on real devices. Fixes merged upstream in credo-ts."
+        "desc": "Full-stack engineer on Verana, an open trust layer for digital identity. Joined as an intern in September 2025, software engineer and researcher from October 2025, lead since July 2026. Lead the Verana dashboard frontend (Next.js, shadcn/ui): the v0.23 redesign, Corporation governance with operator and fee grants, and review of the team's frontend work. Built the Verana Playground, live on testnet, which brings the trust layer into 10+ identity wallets: the EUDI reference wallet, Paradym, Sphereon, Procivis, AltMe and MOSIP Inji. Shipped the OpenID4VC issuer and verifier plugin for VS Agent (OID4VCI, OID4VP, SD-JWT VC, fail-closed trust checks). Contributor to the Verifiable Trust Spec v4 and v5, including the SD-JWT VC section. Rebuilt the Verana Visualizer and wrote its v4 spec. Research on wallet interoperability, 370+ merged PRs across verana-labs, and fixes merged upstream in credo-ts at the OpenWallet Foundation (10 merged PRs)."
       },
       {
         "title": "Co-founder & CIO",
         "company": "CiteMe",
         "period": "Jun 2026 – Present",
-        "desc": "Generative engine optimization platform measuring and improving how brands appear inside AI search engines. Own data, backend direction and infrastructure: Supabase with Postgres and pgvector for retrieval, a custom job queue, the multi-provider LLM layer, and the observability and billing plumbing behind a product with paying customers."
+        "desc": "Generative engine optimization platform measuring and improving how brands appear inside AI search engines. Own data, backend direction and infrastructure: Supabase with Postgres and pgvector for retrieval, a custom job queue, the multi-provider LLM layer, and the observability and billing plumbing behind a product with paying customers. Also own the developer surface: the npm CLI and MCP server (1,500+ downloads) and the hosted MCP."
       },
       {
-        "title": "Software Engineer (apprentice)",
+        "title": "Fullstack & AI Engineer (apprentice)",
         "company": "Hop Hop Immo",
         "period": "Jan 2026 – Present",
-        "desc": "Built Hoppy, the conversational AI assistant that helps buyers search a catalogue of 28,000+ new-build homes. Work across the Next.js site and its Java API: listing and programme pages, city pages, geo-search, financing simulators, user accounts, an in-house consent banner, and the Python agent pipeline that writes content. Internship in early 2026, freelance from March, apprenticeship since September 2026."
+        "desc": "French platform for buying new-build homes: 28,000+ listings, programme and city pages, geo-search, financing and tax simulators, buyer accounts, and Hoppy, a 24/7 AI voice assistant. First hire: internship from January 2026, freelance from February, apprenticeship since September 2026. Built Hoppy, the Jeanbrun tax simulator and its SEO pages, the AI Writer admin and the Python content pipeline behind it, a GDPR consent proof journal and a lead-erasure queue, and repaired CI so the 1,161-test suite actually runs."
       },
       {
         "title": "Founder",
         "company": "Klyx",
         "period": "Apr 2025 – Present",
-        "desc": "Web and AI studio for startups and tech teams, run end to end: AI audits, sites built to be read by Google and AI engines, and assistants or agents shipped in two-week sprints. Clients include PKBA, Kenzi and Reciproq."
+        "desc": "Web consulting and AI agency in Bordeaux. Consulting: technical and AI audits, architecture and stack choices, GEO and SEO strategy, scoping. Forward-deployed engineering, with an engineer embedded in the client's team: my Verana and 2060.io work runs through Klyx. Fixed-scope offers too: AI audit, AI sprint, AI automation, and sites. 6+ client sites delivered. Clients include PKBA, Kenzi and Reciproq."
       },
       {
         "title": "Web Developer",
@@ -189,6 +205,12 @@
       }
     ],
     "education": [
+      {
+        "title": "Incoming Visiting Student (Computer Science)",
+        "school": "Tsinghua University",
+        "period": "Fall 2027",
+        "desc": "Visiting student in computer science, starting in fall 2027."
+      },
       {
         "title": "Computer Science Engineering Programme",
         "school": "EPSI Bordeaux",
@@ -223,7 +245,7 @@
     "engagement": [
       {
         "title": "Standards Bodies",
-        "desc": "Member of the W3C Credentials Community Group, the Trust over IP Foundation, the Agentic AI Foundation and the Linux Foundation. Co-author of the Verana trust specifications."
+        "desc": "Core member of the Verana Foundation. Member of the ITU-T Focus Group on Trust and Identity for Humans and Agentic AI (FG-TIDA) since November 2026, via 2060.io. Member of the W3C Credentials Community Group, the Trust over IP Foundation, the Agentic AI Foundation and the Linux Foundation. Co-author of the Verana trust specifications."
       },
       {
         "title": "Open Source",
@@ -242,7 +264,7 @@
         "desc": "Active member of the Google Developer Group since 2024, attending meetups and codelabs on web, cloud and AI across the Bordeaux tech ecosystem."
       }
     ],
-    "metaDescription": "Software engineer at 2060.io working on Verana. Experience, education, technical skills and community work."
+    "metaDescription": "Lead software engineer at 2060.io working on Verana. Experience, education, technical skills and community work."
   },
   "talks": {
     "title": "Talks & Presentations",

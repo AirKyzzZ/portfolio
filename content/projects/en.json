@@ -1,5 +1,42 @@
 [
   {
+    "slug": "leonida-victory",
+    "title": "Leonida & VIctory",
+    "description": "Open-source projects bringing the Xbox version of GTA VI natively to PC. I worked on the C++ / Vulkan runtime.",
+    "longDescription": "Contributor to Leonida and VIctory, open-source projects bringing the Xbox version of GTA VI natively to PC. On Leonida I worked on the C++ / Vulkan runtime: PE loader, file system, GameInput and XGameRuntime layers, audio decoder and model viewer, plus docs and tests (21 commits on main). Contributor to VIctory.",
+    "technologies": [
+      "C++",
+      "Vulkan"
+    ],
+    "featured": true,
+    "year": 2026
+  },
+  {
+    "slug": "hermes-superagent",
+    "title": "hermes-superagent",
+    "description": "Plugin for Nous Research's Hermes Agent, listed in its official plugin catalog: one router in front of a worker per task, a watchdog that restarts stuck workers, and a ledger that never drops an issue, task or Claude Code session.",
+    "technologies": [
+      "Python",
+      "Hermes Agent",
+      "Claude Code"
+    ],
+    "sourceUrl": "https://github.com/AirKyzzZ/hermes-superagent",
+    "featured": true,
+    "year": 2026
+  },
+  {
+    "slug": "math-harness",
+    "title": "math-harness",
+    "description": "Point your own Claude or Codex at open math problems. A proof only counts once Lean checks it, through lake comparator.",
+    "technologies": [
+      "Python",
+      "Lean 4"
+    ],
+    "sourceUrl": "https://github.com/AirKyzzZ/math-harness",
+    "featured": false,
+    "year": 2026
+  },
+  {
     "slug": "euthyne",
     "title": "Euthyne",
     "description": "Accountability for AI agents: what each agent was allowed to do next to what it did, signed and checkable by anyone. Starting with coding agents.",
@@ -56,7 +93,7 @@
     "slug": "citeme",
     "title": "CiteMe",
     "description": "Generative engine optimization platform measuring how often AI search engines cite a brand.",
-    "longDescription": "Search is moving from Google to AI answer engines. CiteMe crawls a site, runs multi-provider audits across the major AI engines, and returns a 0 to 100 score with prioritized, actionable fixes. A tracker surfaces real AI-bot visits so customers see which engines are reading their content. I co-founded it and serve as CIO, owning data, backend direction and infrastructure. Runs on Next.js 16, React 19, Supabase with pgvector for retrieval, a custom job queue, a multi-provider LLM layer, and Stripe billing.",
+    "longDescription": "Search is moving from Google to AI answer engines. CiteMe crawls a site, runs multi-provider audits across the major AI engines, and returns a 0 to 100 score with prioritized, actionable fixes. A tracker surfaces real AI-bot visits so customers see which engines are reading their content. I co-founded it and serve as CIO, owning data, backend direction and infrastructure. Runs on Next.js 16, React 19, Supabase with pgvector for retrieval, a custom job queue, a multi-provider LLM layer, and Stripe billing. I also own the developer surface: the npm CLI and MCP server, with 1,500+ downloads, and the hosted MCP.",
     "technologies": [
       "Next.js",
       "React",
@@ -72,8 +109,8 @@
   {
     "slug": "klyx",
     "title": "Klyx",
-    "description": "Web and AI studio for startups and tech teams: sites, AI audits, assistants and agents.",
-    "longDescription": "Klyx is the studio I founded in Bordeaux. It started as a web studio and now does web and AI for startups and tech teams: an AI audit to find where it actually pays off, sites built to be read by both Google and AI engines, and assistants, agents and MCP servers shipped in two-week sprints on the client's own data. Clients talk directly to the person writing the code.",
+    "description": "Web consulting and AI agency in Bordeaux: consulting, forward-deployed engineering and fixed-scope AI and web offers.",
+    "longDescription": "Klyx is the web consulting and AI agency I founded in Bordeaux. Consulting first: technical and AI audits, architecture and stack choices, GEO and SEO strategy, scoping. Then forward-deployed engineering, where an engineer works inside the client's team; my Verana and 2060.io work runs through Klyx. And fixed-scope offers: an AI audit, an AI sprint, AI automation, and sites. 6+ client sites delivered so far. Clients talk directly to the person writing the code.",
     "technologies": [
       "Next.js",
       "TypeScript",
@@ -88,12 +125,13 @@
   {
     "slug": "hophopimmo",
     "title": "Hop Hop Immo",
-    "description": "New-build property platform with Hoppy, a conversational AI assistant over 28,000+ homes.",
-    "longDescription": "Hop Hop Immo is a Bordeaux platform for new-build homes, with a catalogue of 28,000+ properties. I built Hoppy, the conversational AI assistant live on the site that qualifies buyers and points them to matching homes. Beyond Hoppy I work across the Next.js site and its Java API: listing and programme pages, city pages, geo-search, financing simulators, user accounts and an in-house consent banner, plus the Python agent pipeline that writes content. I started as an intern in January 2026 and have been an apprentice there since September.",
+    "description": "French new-build home platform with 28,000+ listings and Hoppy, a 24/7 AI voice assistant.",
+    "longDescription": "Hop Hop Immo is a French platform for buying new-build homes: 28,000+ listings, programme and city pages, geo-search, financing and tax simulators, buyer accounts, and Hoppy, a 24/7 AI voice assistant. I'm the first hire: intern from January 2026, freelance from February, apprentice since September. I built Hoppy, the Jeanbrun tax simulator and its SEO pages, the AI Writer admin and the Python content pipeline behind it, a GDPR consent proof journal and a lead-erasure queue, and I repaired CI so the 1,161-test suite actually runs.",
     "technologies": [
       "Next.js",
       "TypeScript",
       "Node.js",
+      "Python",
       "ElevenLabs",
       "CRM integrations"
     ],
