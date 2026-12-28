@@ -1,5 +1,7 @@
+import type { Metadata } from 'next'
 import { setRequestLocale, getTranslations } from 'next-intl/server'
 import { getAllBlogPosts } from '@/lib/mdx'
+import { alternatesFor } from '@/lib/metadata'
 import { BlogCard } from '@/components/ui/blog-card'
 import { routing } from '@/i18n/routing'
 
@@ -9,6 +11,16 @@ export function generateStaticParams() {
 
 type Props = {
   params: Promise<{ locale: string }>
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: 'nav' })
+
+  return {
+    title: t('blog'),
+    alternates: alternatesFor(locale, '/blog/'),
+  }
 }
 
 export default async function BlogPage({ params }: Props) {

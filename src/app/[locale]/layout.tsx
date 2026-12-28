@@ -9,6 +9,7 @@ import { routing } from '@/i18n/routing'
 import { Header } from '@/components/layout/header'
 import { Footer } from '@/components/layout/footer'
 import { PersonSchema } from '@/components/seo/structured-data'
+import { PageViewTracker } from '@/components/analytics/page-view-tracker'
 import { GOATCOUNTER_URL } from '@/lib/constants'
 import '../globals.css'
 
@@ -114,6 +115,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           src="https://gc.zgo.at/count.js"
           strategy="afterInteractive"
         />
+        <PageViewTracker />
       </body>
     </html>
   )
